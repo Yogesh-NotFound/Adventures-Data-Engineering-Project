@@ -1,0 +1,31 @@
+{
+    "name": "DS_HTTP_14_01_26",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "LS_HTTP_14_01_SOURCE",
+            "type": "LinkedServiceReference"
+        },
+        "parameters": {
+            "L_U_RL": {
+                "type": "string"
+            }
+        },
+        "annotations": [],
+        "type": "DelimitedText",
+        "typeProperties": {
+            "location": {
+                "type": "HttpServerLocation",
+                "relativeUrl": {
+                    "value": "@dataset().L_U_RL",
+                    "type": "Expression"
+                }
+            },
+            "columnDelimiter": ",",
+            "escapeChar": "\\",
+            "firstRowAsHeader": true,
+            "quoteChar": "\""
+        },
+        "schema": []
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}
